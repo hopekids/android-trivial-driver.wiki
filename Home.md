@@ -25,6 +25,8 @@
 فایل IInAppBillingService.aidl و پوشهٔ util از کد مثال را به پروژهٔ خود اضافه کنید. حواستان باشد که نام بستهٔ فایل‌های درون پوشهٔ util را با توجه به محل جدیدشان چنانچه لازم است ویرایش و به‌روز کنید. در انتهای این کار ساختار پوشه‌بندی پروژهٔ شما در android studio باید شبیه تصویر زیر باشد. 
 </p>
 
+![project structure](https://github.com/hopekids/android-trivial-driver/blob/master/screenshots/Utils.png)
+
 <h2 dir="rtl" align="right">
 سه: مجوز دسترسی
 </h2>
